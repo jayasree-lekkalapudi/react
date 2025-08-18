@@ -1,0 +1,21 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "learning react",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jayasree-lekkalapudi/react.git"
+  },
+  "author": "Jayasree Lekkalapudi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jayasree-lekkalapudi/react/issues"
+  },
+  "homepage": "https://github.com/jayasree-lekkalapudi/react#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  }
+}
